@@ -1,0 +1,26 @@
+<idea-plugin>
+    <id>com.idcom4.xmemsyntaxhighlight</id>
+    <name>Xmem syntax highlight</name>
+    <version>1.0</version>
+    <vendor email="cornuau.idriss@gmail.com">IdCom4</vendor>
+
+
+    <description><![CDATA[
+        Support for xmem files (.xmem) with syntax highlighting.
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType
+                name="Xmem"
+                language="Xmem"
+                extensions="xmem"
+                implementationClass="com.idcom4.xmemsyntaxhighlight.XmemFileType"
+        />
+        <lang.syntaxHighlighterFactory
+                language="Xmem"
+                implementationClass="com.idcom4.xmemsyntaxhighlight.XmemSyntaxHighlighterFactory"/>
+    </extensions>
+</idea-plugin>
